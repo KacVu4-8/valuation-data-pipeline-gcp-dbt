@@ -1,0 +1,23 @@
+BÁO CÁO DỮ LIỆU THIẾU (MISSING VALUES)
+Tiêu đề                                            819
+Mô tả                                              819
+Danh sách người thực hiện tại các giai đoạn        819
+Ngày chứng thư thay thế                            818
+Số ĐNTT                                            816
+Ngày ĐNTT                                          816
+Số lượng bảng tính                                 814
+Số lượng thửa đất                                  813
+Ngày yêu cầu                                       809
+Ngày BBTL                                          809
+Số lượng MMTB/PTVT/ĐS khác                         807
+Số km (khoảng cách 1 chiều từ công ty đến TSTĐ)    802
+Chiết khấu (%)                                     788
+Thời điểm khảo sát                                 778
+Số bản HĐ Bên B                                    762
+Số bản HĐ Bên A                                    762
+Số bản HĐ                                          749
+Số bản CT                                          744
+Thời điểm thẩm định                                694
+Lần cập nhật gần nhất                              692
+Ngày chứng thư                                     276
+Ngày hợp đồng                                       31

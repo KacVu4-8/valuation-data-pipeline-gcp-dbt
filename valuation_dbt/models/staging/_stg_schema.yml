@@ -1,0 +1,22 @@
+version: 2
+
+models:
+  - name: stg_valuation
+    description: "Dữ liệu valuation đã được làm sạch và cast type"
+    columns:
+      - name: valuation_id
+        description: "Mã định danh duy nhất của hồ sơ"
+        tests:
+          - unique
+          - not_null
+      - name: revenue_vnd
+        description: "Doanh thu hồ sơ"
+        tests:
+          - not_null
+
+  - name: mart_branch_performance
+    description: "Bảng kết quả cuối cùng phục vụ Power BI Dashboard"
+    columns:
+      - name: branch_name
+        tests:
+          - not_null

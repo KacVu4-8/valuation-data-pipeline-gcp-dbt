@@ -1,0 +1,7 @@
+version: 2
+sources:
+  - name: valuation_bronze
+    database: valuation-project-2025
+    schema: valuation_bronze
+    tables:
+      - name: raw_data

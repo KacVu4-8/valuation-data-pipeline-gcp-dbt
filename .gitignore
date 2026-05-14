@@ -1,0 +1,32 @@
+# GCP & Secrets
+config/gcp-key.json
+*.json
+!valuation_dbt/dbt_project.yml
+!valuation_dbt/packages.yml
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+.env
+
+# dbt
+valuation_dbt/target/
+valuation_dbt/dbt_packages/
+valuation_dbt/logs/
+
+# Data & Logs
+logs/
+data/raw/*
+data/processed/*
+data/exports/*
+warehouse/
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
