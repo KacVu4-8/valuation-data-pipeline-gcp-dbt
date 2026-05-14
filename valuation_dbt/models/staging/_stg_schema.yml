@@ -5,18 +5,33 @@ models:
     description: "Dữ liệu valuation đã được làm sạch và cast type"
     columns:
       - name: valuation_id
-        description: "Mã định danh duy nhất của hồ sơ"
         tests:
           - unique
           - not_null
-      - name: revenue_vnd
-        description: "Doanh thu hồ sơ"
+
+  - name: dim_branch
+    description: "Bảng Dimension Chi nhánh"
+    columns:
+      - name: branch_sk
         tests:
+          - unique
           - not_null
 
-  - name: mart_branch_performance
-    description: "Bảng kết quả cuối cùng phục vụ Power BI Dashboard"
+  - name: dim_date
+    description: "Bảng Dimension Thời gian (Calendar Table)"
     columns:
-      - name: branch_name
+      - name: date
+        tests:
+          - unique
+          - not_null
+
+  - name: fact_valuation
+    description: "Bảng Fact chính chứa các giao dịch thẩm định"
+    columns:
+      - name: valuation_id
+        tests:
+          - unique
+          - not_null
+      - name: branch_sk
         tests:
           - not_null
