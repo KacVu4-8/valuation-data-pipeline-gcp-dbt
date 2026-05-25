@@ -1,0 +1,11 @@
+valuation_dbt:
+  target: dev
+  outputs:
+    dev:
+      type: bigquery
+      method: service-account
+      project: valuation-project-2025
+      dataset: valuation_dbt_dev
+      threads: 4
+      keyfile: D:\Nguyen Khac Vu\Hoc\valuation_data_pipeline\config\gcp-key.json
+      location: US
